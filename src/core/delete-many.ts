@@ -20,7 +20,7 @@ export async function handleDeleteMany(opts: HandlerArgs) {
   const logs: Omit<AuditLog, "id">[] = currentRecords.map((record: any) => ({
     action: "DELETE",
     model: modelName,
-    recordId: record.id,
+    recordId: String(record.id),
     oldData: record,
   }));
 

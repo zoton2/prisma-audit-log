@@ -37,7 +37,7 @@ export async function handleUpdate(
   const auditLog: Omit<AuditLog, "id"> = {
     action,
     model: modelName,
-    recordId: result.id,
+    recordId: String(result.id),
     oldData,
     newData,
     changedFields,

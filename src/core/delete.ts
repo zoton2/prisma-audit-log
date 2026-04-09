@@ -15,7 +15,7 @@ export async function handleDelete(opts: HandlerArgs) {
     const auditLog: Omit<AuditLog, "id"> = {
       action: "DELETE",
       model: modelName,
-      recordId: current.id,
+      recordId: String(current.id),
       oldData: current,
     };
 

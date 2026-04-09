@@ -50,7 +50,7 @@ export async function handleUpdateMany(opts: HandlerArgs) {
     logs.push({
       action: "UPDATE",
       model: modelName,
-      recordId: current.id,
+      recordId: String(current.id),
       oldData,
       newData,
       changedFields,

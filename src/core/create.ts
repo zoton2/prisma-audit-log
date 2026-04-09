@@ -12,7 +12,7 @@ export async function handleCreate(
   const auditLog: Omit<AuditLog, "id"> = {
     action,
     model: modelName,
-    recordId: result.id,
+    recordId: String(result.id),
     newData: result,
   };
 
